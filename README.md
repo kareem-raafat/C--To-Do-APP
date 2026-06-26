@@ -1,0 +1,1 @@
+CLI Todo List is a simple yet powerful command-line task management application written in C++. It allows users to manage their daily tasks efficiently with features like priority tagging (High/Medium/Low), strict calendar date validation, sorting capabilities, and persistent storage that automatically loads and saves your tasks to a text file.
