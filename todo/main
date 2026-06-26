@@ -1,0 +1,52 @@
+#include <iostream>
+#include "addtask_header.h"
+
+
+using namespace std;
+
+int main() {
+
+    loadTasks();
+    int choice;
+
+    while (true) {
+        cout << "\n--- Todo List Menu ---\n"
+             << "1. Add task\n"
+             << "2. Edit task\n"
+             << "3. View tasks\n"
+             << "4. Complete task\n"
+             << "5. Delete task\n"
+             << "6. Sort Tasklist\n"
+             << "7. Save and Exit\n"
+             << "Choose an option: ";
+
+        cin >> choice;
+
+        switch (choice) {
+            case 1:
+                addTask();
+                break;
+            case 2:
+                editTask();
+                break;
+            case 3:
+                viewTasks();
+                break;
+            case 4:
+                completeTask();
+                break;
+            case 5:
+                deleteTask();
+                break;
+            case 6:
+                sortTasks();
+                break;
+            case 7:
+                cout << "Exiting program. Goodbye!\n";
+                saveTasks();
+                return 0;
+            default:
+                cout << "Invalid option. Try again.\n";
+        }
+    }
+}
